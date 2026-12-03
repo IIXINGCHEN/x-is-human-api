@@ -1,5 +1,8 @@
 # X-is-Human API
 
+> [!IMPORTANT]
+> 本项目已失效，因此仓库已归档。
+
 > 反混淆和反爬虫分析API服务 - 白帽安全研究工具
 
 [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)](https://github.com/users/karen/packages/container/package/x-is-human-api)
